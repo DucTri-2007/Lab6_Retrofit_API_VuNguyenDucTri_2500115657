@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lab6_Retrofit_API</string>
+    <string name="product_price">$%1$.2f</string>
+    <string name="product_image_desc">Ảnh minh họa sản phẩm %1$s</string>
+    <string name="error_network_prefix">Lỗi mạng: %1$s</string>
+    <string name="btn_retry">Thử lại</string>
+    <string name="detail_title">Chi tiết sản phẩm</string>
+    <string name="product_rating">Đánh giá: %1$.1f / 5 (%2$d lượt)</string>
+    <string name="product_description_label">Mô tả chi tiết</string>
+    <string name="error_invalid_product">Không tìm thấy sản phẩm hợp lệ</string>
+    <string name="btn_back">Quay lại</string>
+</resources>
