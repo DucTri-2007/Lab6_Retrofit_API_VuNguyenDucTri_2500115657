@@ -12,10 +12,4 @@ class ProductRepository {
             RetrofitClient.instance.getProducts()
         }
     }
-
-    suspend fun fetchProductById(id: Int): Product {
-        return withContext(Dispatchers.IO) {
-            RetrofitClient.instance.getProductById(id)
-        }
-    }
 }

@@ -1,6 +1,5 @@
 package vn.edu.vlsc.lab6.ui
 
-import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
@@ -22,10 +21,6 @@ class MainActivity : AppCompatActivity() {
 
     private val productAdapter = ProductAdapter { product ->
         Toast.makeText(this, product.title, Toast.LENGTH_SHORT).show()
-        val intent = Intent(this, DetailActivity::class.java).apply {
-            putExtra(DetailActivity.EXTRA_PRODUCT_ID, product.id)
-        }
-        startActivity(intent)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -75,8 +70,6 @@ class MainActivity : AppCompatActivity() {
                 binding.tvError.text = getString(R.string.error_network_prefix, errorMsg)
                 binding.layoutError.visibility = View.VISIBLE
                 binding.recyclerView.visibility = View.GONE
-            } else {
-                binding.layoutError.visibility = View.GONE
             }
         }
     }
