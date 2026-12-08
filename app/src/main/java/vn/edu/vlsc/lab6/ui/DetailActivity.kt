@@ -92,6 +92,8 @@ class DetailActivity : AppCompatActivity() {
                 binding.tvError.text = getString(R.string.error_network_prefix, errorMsg)
                 binding.layoutError.visibility = View.VISIBLE
                 binding.scrollDetail.visibility = View.GONE
+            } else {
+                binding.layoutError.visibility = View.GONE
             }
         }
     }
